@@ -1,0 +1,30 @@
+{
+  "name": "ytcom",
+  "version": "1.0.2",
+  "description": "",
+  "homepage": "https://github.com/Heroboycloud/ytcom#readme",
+  "bugs": {
+    "url": "https://github.com/Heroboycloud/ytcom/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Heroboycloud/ytcom.git"
+  },
+  "dependencies": {
+    "axios": "^1.18.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "googleapis": "^173.0.0",
+    "sentiment": "^5.0.2",
+    "redis": "^5.10.0",
+    "dotenv": "^17.2.3"
+  },
+  "license": "ISC",
+  "author": "Akin",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
